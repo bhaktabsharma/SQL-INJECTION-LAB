@@ -360,3 +360,7 @@ each lab's own "Reset lab" button.
 - **`better-sqlite3` fails to build on install:** ensure you're on a
   supported Node.js LTS version; it ships prebuilt binaries for common
   platforms.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
