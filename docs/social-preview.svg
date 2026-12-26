@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#101417"/>
+  <rect x="48" y="48" width="1184" height="544" rx="18" fill="#181D22" stroke="#28313A" stroke-width="2"/>
+  <text x="96" y="210" font-family="system-ui, sans-serif" font-size="60" font-weight="800" fill="#F7F8FA">SQL-INJECTION-LAB</text>
+  <text x="96" y="275" font-family="system-ui, sans-serif" font-size="26" fill="#9CA3AF">53 realistic SQL-injection labs behind the Meridian storefront</text>
+  <text x="96" y="340" font-family="monospace" font-size="20" fill="#4C8DFF">UNION  •  Blind  •  Second-Order  •  Filter Bypass  •  Loopback-Only</text>
+</svg>

@@ -11,7 +11,8 @@ import ordersTargetRouter from "./target-app/orders";
 import reportsTargetRouter from "./target-app/reports";
 import apiTargetRouter from "./target-app/api";
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT || 3000);
+const HOST = process.env.HOST || "127.0.0.1";
 
 async function start() {
   ensureDatabase();
@@ -56,8 +57,8 @@ async function start() {
     app.use(vite.middlewares);
   }
 
-  app.listen(PORT, () => {
-    console.log(`\n  SQL Injection Lab running → http://localhost:${PORT}\n`);
+  app.listen(PORT, HOST, () => {
+    console.log(`\n  SQL Injection Lab running → http://${HOST}:${PORT}\n`);
   });
 }
 

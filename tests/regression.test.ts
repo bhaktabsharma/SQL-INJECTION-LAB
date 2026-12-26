@@ -411,7 +411,7 @@ async function fullExploitCoverage() {
   // ---- Expert ----
   await fullCycleTracked("e01-time-blind", async () => {
     const payload =
-      "1 AND (SELECT COUNT(*) FROM (WITH RECURSIVE cnt(x) AS (SELECT 1 UNION ALL SELECT x+1 FROM cnt WHERE x<3000000) SELECT x FROM cnt))>0";
+      "1 AND (SELECT COUNT(*) FROM (WITH RECURSIVE cnt(x) AS (SELECT 1 UNION ALL SELECT x+1 FROM cnt WHERE x<6000000) SELECT x FROM cnt))>0";
     const r = await getWith("/api/labs/e01-time-blind/interact?" + new URLSearchParams({ id: payload }));
     return r.body?.exploited === true;
   });
